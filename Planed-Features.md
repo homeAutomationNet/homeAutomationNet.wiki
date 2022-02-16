@@ -15,3 +15,7 @@
   * oracle
 
 - how to...
+  * versioning ?
+  * update main?
+  * manage adapters? maybe via nuget?
+  
