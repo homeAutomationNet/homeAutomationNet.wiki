@@ -6,4 +6,11 @@
   * snmp
   * opcua
   * --> look for more...
+
+- databases:
+  * sqlite
+  * mysql/mariadb
+  * postgres
+  * mssql
+  * oracle
   
